@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1F3A"/>
+      <stop offset="100%" stop-color="#1B3A63"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#g)"/>
+  <rect x="48" y="48" width="1104" height="704" fill="none" stroke="#C6A15B" stroke-opacity="0.35" stroke-width="2"/>
+  <text x="600" y="380" text-anchor="middle" fill="#FAF8F4" font-family="Georgia, serif" font-size="42" letter-spacing="4">SECTOR 51, GURUGRAM</text>
+  <text x="600" y="435" text-anchor="middle" fill="#C6A15B" font-family="Arial, sans-serif" font-size="20" letter-spacing="2">Next to Mall Fifty One • Near Artemis Hospital</text>
+  <text x="600" y="710" text-anchor="middle" fill="#FAF8F4" fill-opacity="0.45" font-family="Arial, sans-serif" font-size="14">PLACEHOLDER IMAGE — REPLACE WITH PROPERTY PHOTO</text>
+</svg>
